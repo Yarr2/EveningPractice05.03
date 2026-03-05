@@ -19,6 +19,7 @@ public class UniversityRegistry
 
     public void GetMemberStatistic()
     {
+        Console.WriteLine("New statistic part ------------------");
         foreach (UniversityMember member in _members)
         {
             member.ShowStatistic();
