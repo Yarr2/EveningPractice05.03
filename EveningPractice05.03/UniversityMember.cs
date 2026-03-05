@@ -33,6 +33,15 @@ public class UniversityMember
             throw new Exception("Already reached daily limit of tasks");
         }
     }
+
+    public void ShowStatistic()
+    {
+        Console.WriteLine(Name);
+        foreach (string action in ActionLog)
+        {
+            Console.WriteLine(action);
+        }
+    }
     
     
 }
